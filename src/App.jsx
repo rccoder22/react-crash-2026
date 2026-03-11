@@ -1,30 +1,17 @@
 import React from 'react';
 import Navbar from './components/Navbar';
+import Hero from './components/Hero';
 
 const App = () => {
   return (
     <>
 
     <Navbar />
-    
+    {/* <logo className="h-10 w-auto" src="images/logo.png" alt="React Jobs" /> */}
 
     {/* <!-- Hero --> */}
-    <section className="bg-indigo-700 py-20 mb-4">
-      <div
-        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center"
-      >
-        <div className="text-center">
-          <h1
-            className="text-4xl font-extrabold text-white sm:text-5xl md:text-6xl"
-          >
-            Become a React Dev
-          </h1>
-          <p className="my-4 text-xl text-white">
-            Find the React job that fits your skills and needs
-          </p>
-        </div>
-      </div>
-    </section>
+    <Hero title='Test title' subtitle='This is the subtitle' />
+    <Hero />
 
     {/* <!-- Developers and Employers --> */}
     <section className="py-4">
@@ -33,7 +20,7 @@ const App = () => {
           <div className="bg-gray-100 p-6 rounded-lg shadow-md">
             <h2 className="text-2xl font-bold">For Developers</h2>
             <p className="mt-2 mb-4">
-              Browse our React jobs and start your career today
+                
             </p>
             <a
               href="/jobs.html"
